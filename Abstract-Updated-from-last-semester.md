@@ -8,3 +8,4 @@ Welcome to the csc4700-team-project-socialconnect wiki!
 6. Add functionality to sidebar for expanded pages from dashboard​
 7. Add customizability for user's dashboard​
 8. Add moderator role
+9. Add security protocols according to OWASP top 10 and authentication, verify account through email, etc. 
