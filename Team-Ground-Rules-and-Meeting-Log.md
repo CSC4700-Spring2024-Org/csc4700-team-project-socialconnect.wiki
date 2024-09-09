@@ -3,3 +3,7 @@
 3. Communicate what you are working on to the team members in the group chat
 4. Try and meet outside of class together
 5. Be respectful
+
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| NA | NA | NA  | NA  |
