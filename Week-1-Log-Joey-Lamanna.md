@@ -1,3 +1,5 @@
+# WEEK 1 LOG
+
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 8/26/24  | Thought of potential ideas to work on | IC  | 60  |
@@ -5,3 +7,12 @@
 | 8/30/24 | Identified existing bugs and created feature list with the group | IC  | 20 |
 | 8/31/24 - 9/3/24 |  Looked into facebook account issues to access developer info and researched security functions for our website and OWASP| OC  | 60 |
 
+
+# WEEK 2 LOG
+
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/4/24  | Went over our web application with our buddy group and continued researching security implementations in spring boot | IC  | 50  |
+| 9/6/24  | Updated Trello board and updated the product backlog for the future features to be implemented to Social Connect | IC | 50  |
+| 9/7/24 - 9/8/24 | Created team log and rules page. Continued researching security features to add to social connect and took note of tutorials | OC  | 60 |
+| 9/9/24 | Worked with the team to make sure we could all work locally on our website so we can add our own features to the project. Updated Trello board with bugs we found during this process | IC  | 50 |
