@@ -22,4 +22,4 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/11/24  | Downloaded and set up mySQL workbench on my computer so I could have access to the database to help with implementing security features| IC  | 50  |
-| 9/11/24  | Began implementation of email verification  | OC | 120  |
+| 9/11/24  | Began implementation of email verification  | OC | 180  |
