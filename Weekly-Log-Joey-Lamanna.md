@@ -16,3 +16,10 @@
 | 9/6/24  | Updated Trello board and updated the product backlog for the future features to be implemented to Social Connect | IC | 50  |
 | 9/7/24 - 9/8/24 | Created team log and rules page. Continued researching security features to add to social connect and took note of tutorials | OC  | 60 |
 | 9/9/24 | Worked with the team to make sure we could all work locally on our website so we can add our own features to the project. Updated Trello board with bugs we found during this process | IC  | 50 |
+
+# WEEK 3 LOG
+
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/11/24  | Downloaded and set up mySQL workbench on my computer so I could have access to the database to help with implementing security features| IC  | 50  |
+| 9/11/24  | Began implementation of email verification  | OC | 120  |
