@@ -24,5 +24,5 @@
 | 9/11/24  | Downloaded and set up mySQL workbench on my computer so I could have access to the database to help with implementing security features| IC  | 50  |
 | 9/11/24  | Began implementation of email verification  | OC | 180  |
 | 9/13/24  | Worked with Dan to resolve bug that came about while changing database schema to implement email verification  | IC | 60  |
-| 9/14/24 -  9/15/24  | Implement email verification and work on slideshow presentation  | OC | N/A  |
+| 9/14/24 -  9/15/24  | Implement email verification and work on slideshow presentation  | OC | 300 |
 
