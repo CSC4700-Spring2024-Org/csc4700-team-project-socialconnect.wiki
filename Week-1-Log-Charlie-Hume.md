@@ -4,7 +4,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
-
+<h1 style="font-size: 48px; font-weight: bold;">Week 1</h1>
 <table border="1">
     <tr>
         <th>Date</th>
@@ -29,6 +29,62 @@
         <td>Continued process for getting our web application approved by TikTok</td>
         <td>IC</td>
         <td>1 hour</td>
+    </tr>
+</table>
+
+</body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<h1 style="font-size: 48px; font-weight: bold;">Week 2</h1>
+<table border="1">
+    <tr>
+        <th>Date</th>
+        <th>Task Description</th>
+        <th>IC/OC</th>
+        <th>Time Spent</th>
+    </tr>
+    <tr>
+        <td>9/4</td>
+        <td>Created Privacy Policy for Social Connect</td>
+        <td>OC</td>
+        <td>2 hours</td>
+    </tr>
+    <tr>
+        <td>9/5</td>
+        <td>Created Terms and Service for Social Connect</td>
+        <td>OC</td>
+        <td>1 hour</td>
+    </tr>
+</table>
+
+</body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<h1 style="font-size: 48px; font-weight: bold;">Week 3</h1>
+<table border="1">
+    <tr>
+        <th>Date</th>
+        <th>Task Description</th>
+        <th>IC/OC</th>
+        <th>Time Spent</th>
+    </tr>
+    <tr>
+        <td>9/11</td>
+        <td>Bug fixing for analytics component</td>
+        <td>IC</td>
+        <td>2 hours</td>
+    </tr>
+    <tr>
+        <td>9/13</td>
+        <td>More bug fixing for analytics</td>
+        <td>IC</td>
+        <td>3 hour</td>
     </tr>
 </table>
 
