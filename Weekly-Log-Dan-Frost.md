@@ -18,3 +18,9 @@ Week 3
 | ------------- | ------------- |------------- | ------------- |
 | 9/13/24 - 9/15/24 | Assisted with email verification | IC/OC  | 180m |
 | 9/11/24 - 9/16/24 | Began creation and design of posting page | IC/OC | 180m
+
+Week 4
+
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/16/24 - 9/20/24 | Implemented logic and API calls for posting | IC/OC  | 240m |
