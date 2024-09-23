@@ -33,5 +33,5 @@
 | 9/16/24  | Finished up slideshow presentation| OC  | 50  |
 | 9/18/24  | Presented in class and release 1  | IC | 5  |
 | 9/20/24  | Worked with Dan to test posting implementation that he did and worked on making the email verification CSS styling | IC/OC | 120  |
-| 9/21-22/24 -  9/15/24  |   | OC | 0 |
+| 9/23/24| Fixed CSS email verification styling and verification email text to say 'Social Connect' and worked on posting with Dan  | IC | 120 |
 
