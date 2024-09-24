@@ -89,4 +89,34 @@
 </table>
 
 </body>
+<body>
+<h1 style="font-size: 48px; font-weight: bold;">Week 4</h1>
+<table border="1">
+    <tr>
+        <th>Date</th>
+        <th>Task Description</th>
+        <th>IC/OC</th>
+        <th>Time Spent</th>
+    </tr>
+    <tr>
+        <td>9/17</td>
+        <td>Worked on new graph component</td>
+        <td>IC</td>
+        <td>2 hours</td>
+    </tr>
+    <tr>
+        <td>9/19</td>
+        <td>Worked on new graph component</td>
+        <td>IC</td>
+        <td>3 hours</td>
+    </tr>
+    <tr>
+        <td>9/21</td>
+        <td>Worked on new graph component</td>
+        <td>IC</td>
+        <td>3 hours</td>
+    </tr>
+</table>
+
+</body>
 </html>
