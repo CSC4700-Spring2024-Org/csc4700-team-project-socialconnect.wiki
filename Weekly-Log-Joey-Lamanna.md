@@ -41,7 +41,7 @@
 | ------------- | ------------- |------------- | ------------- |
 | 9/25/24  | Revamped Social Connect Design Hub Colors in CSS to look more professional| IC  | 50  |
 | 9/27/24  | Helped Dan test posting | IC/OC | 50  |
-| 9/30/24  | Worked with Dan to test posting implementation and iron out bugs further| IC/OC | 120  |
+| 9/30/24  | Worked with Dan to test posting implementation and iron out bugs further and fixed calendar component| IC/OC | 120  |
 
 
 
