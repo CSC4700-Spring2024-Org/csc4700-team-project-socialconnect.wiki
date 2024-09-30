@@ -24,3 +24,10 @@ Week 4
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/16/24 - 9/20/24 | Implemented logic and API calls for posting | IC/OC  | 240m |
+
+Week 5
+
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/21/24 - 9/27/24 | Finished posting logic and fixed some bugs associated with it | IC/OC  | 180m |
+| 9/25/24 - 9/27/24 | Began research and some coding on formatting files for instagram | IC/OC  | 30m |
