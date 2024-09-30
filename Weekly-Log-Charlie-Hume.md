@@ -142,7 +142,7 @@
     </tr>
     <tr>
         <td>9/27</td>
-        <td>Added Privacy Policy Page</td>
+        <td>Added Icons to graph component</td>
         <td>IC</td>
         <td>2 hours</td>
     </tr>
