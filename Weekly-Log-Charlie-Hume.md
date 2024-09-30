@@ -146,6 +146,12 @@
         <td>IC</td>
         <td>2 hours</td>
     </tr>
+<tr>
+        <td>9/29</td>
+        <td>Added Privacy Policy and Terms of Service to sidebar. Created Privacy Policy Page.</td>
+        <td>IC</td>
+        <td>4.5 hours</td>
+    </tr>
 </table>
 
 </body>
