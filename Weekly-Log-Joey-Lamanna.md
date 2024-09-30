@@ -35,3 +35,13 @@
 | 9/20/24  | Worked with Dan to test posting implementation that he did and worked on making the email verification CSS styling | IC/OC | 120  |
 | 9/23/24| Fixed CSS email verification styling and verification email text to say 'Social Connect' and worked on posting with Dan  | IC | 120 |
 
+# WEEK 5 LOG
+
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/25/24  | Revamped Social Connect Design Hub Colors in CSS to look more professional| IC  | 50  |
+| 9/27/24  | Helped Dan test posting | IC/OC | 50  |
+| 9/30/24  | Worked with Dan to test posting implementation and iron out bugs further| IC/OC | 120  |
+
+
+
