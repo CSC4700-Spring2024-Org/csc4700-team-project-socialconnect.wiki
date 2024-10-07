@@ -47,7 +47,7 @@
 
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 10/2/24  | Fixed graph component not fitting correctly in the box without scrolling | IC  | 50  |
+| 10/2/24  | Fixed graph component not fitting correctly in the box without scrolling and started working on presentation | IC  | 50  |
 | 10/4/24  | Helped Dan test posting and debug process to format videos for posting and got it to work! | IC | 50  |
 | 10/6/24  |Worked with the group to make presentation, test dev and main branch merged correctly and iron out bugs further for 2nd release| OC | 120  |
 | 10/7/24  |Presented 2nd Release| OC | 120 |
