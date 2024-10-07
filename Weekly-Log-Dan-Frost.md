@@ -31,3 +31,9 @@ Week 5
 | ------------- | ------------- |------------- | ------------- |
 | 9/21/24 - 9/27/24 | Finished posting logic and fixed some bugs associated with it | IC/OC  | 180m |
 | 9/25/24 - 9/27/24 | Began research and some coding on formatting files for instagram | IC/OC  | 30m |
+
+Week 6
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/29/24 - 10/5/24 | Finished ffmpeg file formatter for Instagram | IC/OC  | 420m |
+| 10/6/24 | Added functionality for replying to comments | IC/OC  | 120m |
