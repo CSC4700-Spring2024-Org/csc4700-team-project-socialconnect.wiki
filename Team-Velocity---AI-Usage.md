@@ -1,0 +1,3 @@
+Velocity - We don't have enough to calculate our velocity since we haven't been assigning story points to stories.
+
+AI Usage - We've been using ChatGPT to help brainstorm ideas for how to tackle problems, sort of as a glorified Google. For example, we used it to come up with our FFMPEG solution to file formatting. We've also used it for small code snippets, but have found that it is bad at making these snippets work in a larger system. We often have to make tweaks to the code given in order for it to work or account for edge cases.
