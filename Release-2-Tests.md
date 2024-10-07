@@ -3,12 +3,12 @@
 # Posting
 
 Sample Output from backend (10/6):
-Post Container ID: 1024790280
-Post Container Status: IN_PROGRESS
-Post Container Status: IN_PROGRESS
-Post Container Status: FINISHED
+Post Container ID: 1024790280\n
+Post Container Status: IN_PROGRESS\n
+Post Container Status: IN_PROGRESS\n
+Post Container Status: FINISHED\n
 Post Permalink: https://www.instagram.com/reel/DAn9wBeuxSW/
-
+\n\n
 Sample Output from backend (10/2):
 Post Container ID: 1029038491
 Post Container Status: IN_PROGRESS
