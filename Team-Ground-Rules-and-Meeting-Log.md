@@ -6,4 +6,7 @@
 
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| NA | NA | NA  | NA  |
+| 9/23 | Homepage design discussion and working session | OC | 60m |
+| 9/30 | Test/Troubleshoot Posting | OC | 60m |
+| 10/2 | Test/Troubleshoot Posting | OC | 60m |
+| 10/6 | Bug troubleshooting and release 2 prep | OC | 30m |
