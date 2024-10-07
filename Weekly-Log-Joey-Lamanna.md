@@ -43,5 +43,14 @@
 | 9/27/24  | Helped Dan test posting | IC/OC | 50  |
 | 9/30/24  | Worked with Dan to test posting implementation and iron out bugs further and fixed calendar component| IC/OC | 120  |
 
+# WEEK 6 LOG
+
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/2/24  | Fixed graph component not fitting correctly in the box without scrolling | IC  | 50  |
+| 10/4/24  | Helped Dan test posting and debug process to format videos for posting and got it to work! | IC | 50  |
+| 10/6/24  |Worked with the group to make presentation, test dev and main branch merged correctly and iron out bugs further for 2nd release| OC | 120  |
+| 10/7/24  |Presented 2nd Release| OC | 120 |
+
 
 
