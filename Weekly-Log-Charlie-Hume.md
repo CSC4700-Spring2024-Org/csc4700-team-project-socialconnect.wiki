@@ -170,6 +170,19 @@
         <td>OC</td>
         <td>1 hour</td>
     </tr>
+<tr>
+        <td>10/3</td>
+        <td>Added Checkboxes (with links) to Sign Up page for PP and ToS</td>
+        <td>IC</td>
+        <td>2 hour</td>
+    </tr>
+<tr>
+        <td>10/6</td>
+        <td>Prepared for presentation</td>
+        <td>OC</td>
+        <td>1 hour</td>
+    </tr>
+
 </table>
 
 </body>
