@@ -174,7 +174,7 @@
         <td>10/3</td>
         <td>Added Checkboxes (with links) to Sign Up page for PP and ToS</td>
         <td>IC</td>
-        <td>2 hour</td>
+        <td>2 hours</td>
     </tr>
 <tr>
         <td>10/6</td>
@@ -217,13 +217,13 @@
         <td>10/16</td>
         <td>Completed Checkboxes (with links) to Sign Up page for PP and ToS. Then made it so form state was saved when links were clicked.</td>
         <td>OC</td>
-        <td>4 hour</td>
+        <td>4 hours</td>
     </tr>
 <tr>
         <td>10/17</td>
         <td>Started making full analytics page. Added selectable buttons for different platforms. Functioning graph for Instagram. Created skeleton for big chunk of the page.</td>
         <td>IC</td>
-        <td>6 hour</td>
+        <td>6 hours</td>
     </tr>
 </table>
 </body>
