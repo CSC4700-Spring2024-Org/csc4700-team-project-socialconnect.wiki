@@ -204,4 +204,27 @@
 </table>
 
 </body>
+<body>
+<h1 style="font-size: 48px; font-weight: bold;">Week 8</h1>
+<table border="1">
+    <tr>
+        <th>Date</th>
+        <th>Task Description</th>
+        <th>IC/OC</th>
+        <th>Time Spent</th>
+    </tr>
+    <tr>
+        <td>10/16</td>
+        <td>Completed Checkboxes (with links) to Sign Up page for PP and ToS. Then made it so form state was saved when links were clicked.</td>
+        <td>OC</td>
+        <td>4 hour</td>
+    </tr>
+<tr>
+        <td>10/17</td>
+        <td>Started making full analytics page. Added selectable buttons for different platforms. Functioning graph for Instagram. Created skeleton for big chunk of the page.</td>
+        <td>OC</td>
+        <td>5 hour</td>
+    </tr>
+</table>
+</body>
 </html>
