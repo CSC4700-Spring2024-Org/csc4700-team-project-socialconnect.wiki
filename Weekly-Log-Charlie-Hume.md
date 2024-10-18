@@ -222,7 +222,7 @@
 <tr>
         <td>10/17</td>
         <td>Started making full analytics page. Added selectable buttons for different platforms. Functioning graph for Instagram. Created skeleton for big chunk of the page.</td>
-        <td>OC</td>
+        <td>IC</td>
         <td>5 hour</td>
     </tr>
 </table>
