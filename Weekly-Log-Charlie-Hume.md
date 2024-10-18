@@ -205,7 +205,7 @@
 
 </body>
 <body>
-<h1 style="font-size: 48px; font-weight: bold;">Week 8</h1>
+<h1 style="font-size: 48px; font-weight: bold;">Fall Break</h1>
 <table border="1">
     <tr>
         <th>Date</th>
