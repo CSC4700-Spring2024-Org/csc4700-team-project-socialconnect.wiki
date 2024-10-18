@@ -84,7 +84,7 @@
         <td>9/13</td>
         <td>More bug fixing for analytics</td>
         <td>IC</td>
-        <td>3 hour</td>
+        <td>3 hours</td>
     </tr>
 </table>
 
