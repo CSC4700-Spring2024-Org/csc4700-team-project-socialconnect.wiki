@@ -227,4 +227,39 @@
     </tr>
 </table>
 </body>
+<body>
+<h1 style="font-size: 48px; font-weight: bold;">Week 8</h1>
+<table border="1">
+    <tr>
+        <th>Date</th>
+        <th>Task Description</th>
+        <th>IC/OC</th>
+        <th>Time Spent</th>
+    </tr>
+    <tr>
+        <td>10/21</td>
+        <td>Worked on analytics page</td>
+        <td>IC</td>
+        <td>1 hour</td>
+    </tr>
+<tr>
+        <td>10/23</td>
+        <td>Worked on analytics page</td>
+        <td>IC</td>
+        <td>1 hour</td>
+    </tr>
+<tr>
+        <td>10/25</td>
+        <td>Worked on analytics page</td>
+        <td>IC</td>
+        <td>1 hour</td>
+    </tr>
+<tr>
+        <td>10/27</td>
+        <td>made all three graphs populate with lines on graphs for each platform that is selected, cannot select zero platforms</td>
+        <td>IC</td>
+        <td>3 hours</td>
+    </tr>
+</table>
+</body>
 </html>
