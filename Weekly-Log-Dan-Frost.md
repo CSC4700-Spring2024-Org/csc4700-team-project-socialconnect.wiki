@@ -37,3 +37,13 @@ Week 6
 | ------------- | ------------- |------------- | ------------- |
 | 9/29/24 - 10/5/24 | Finished ffmpeg file formatter for Instagram | IC/OC  | 420m |
 | 10/6/24 | Added functionality for replying to comments | IC/OC  | 120m |
+
+Week 7
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/7/24 - 10/13/24 | Put in request for TikTok and started oauth implementation | IC/OC  | 120m |
+
+Week 9
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/21/24 - 10/27/24 | Continued TikTok OAUTH implementation | IC/OC  | 300m |
