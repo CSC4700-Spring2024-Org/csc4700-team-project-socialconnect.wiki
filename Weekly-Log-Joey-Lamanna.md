@@ -56,10 +56,14 @@
 
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 10/2/24  | Fixed graph component not fitting correctly in the box without scrolling and started working on presentation | IC  | 50  |
-| 10/4/24  | Helped Dan test posting and debug process to format videos for posting and got it to work! | IC | 50  |
-| 10/6/24  |Worked with the group to make presentation, test dev and main branch merged correctly and iron out bugs further for 2nd release| OC | 120  |
-| 10/7/24  |Presented 2nd Release| OC | 120 |
+| 10/9/24-10/20/24  | Worked on finding more analytics options to give users more data for post performance. Helped Dan test and debug Tik Tok API connection and log in remotely and in class | IC/OC | 360 minutes|
 
+# WEEK 8 LOG
+
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/23/24  | Tik Tok testing, updating kan ban board. | IC  | 50  |
+| 10/25/24  | Began implementation of new analytics with Charlie for instagram and continued testing TikTok api sign in with Dan | IC/OC | 120  |
+| 10/28/24  | Implemented the additional analytics we researched for Instagram API.| IC/OC | 80 |
 
 
