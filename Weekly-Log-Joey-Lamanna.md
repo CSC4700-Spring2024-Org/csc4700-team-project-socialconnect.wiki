@@ -66,4 +66,13 @@
 | 10/25/24  | Began implementation of new analytics with Charlie for instagram and continued testing TikTok api sign in with Dan | IC/OC | 120  |
 | 10/28/24  | Implemented the additional analytics we researched for Instagram API.| IC/OC | 80 |
 
+# WEEK 9 LOG
+
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/29/24-10/30/24   | Worked on analytics page and analytics component for dashboard  | IC/OC | 180 |
+| 11/1/24  |     | IC/OC | 120  |
+| 11/4/24  |     | IC/OC | 80 |
+
+
 
