@@ -43,7 +43,7 @@ Week 7
 | ------------- | ------------- |------------- | ------------- |
 | 10/7/24 - 10/13/24 | Put in request for TikTok and started oauth implementation | IC/OC  | 120m |
 
-Week 9
+Week 8
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/21/24 - 10/27/24 | Continued TikTok OAUTH implementation | IC/OC  | 300m |
