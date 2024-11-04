@@ -71,8 +71,8 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/29/24-10/30/24   | Worked on analytics page and analytics component for dashboard  | IC/OC | 180 |
-| 11/1/24  | Made changes to analytics component dashboard to see more than just likes  | IC/OC | 50  |
-| 11/4/24  |  Began to work on adding TikTok analytics with Dan  | IC | 50 |
+| 11/1/24  | Made changes to analytics component dashboard to see more than just likes, Began to work on adding TikTok analytics with Dan   | IC/OC | 50  |
+| 11/4/24  | Worked on poster sketch for project  | IC | 50 |
 
 
 
