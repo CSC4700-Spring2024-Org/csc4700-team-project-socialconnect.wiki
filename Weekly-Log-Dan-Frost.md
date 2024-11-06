@@ -47,3 +47,9 @@ Week 8
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/21/24 - 10/27/24 | Continued TikTok OAUTH implementation | IC/OC  | 300m |
+
+Week 9
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/28/24 - 11/3/24 | Finished TikTok API call implementation | IC/OC  | 300m |
+| 11/1/24 | Implemented TikTok data into graph component | OC  | 60m |
