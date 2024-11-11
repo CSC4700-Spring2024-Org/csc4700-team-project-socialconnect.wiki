@@ -74,5 +74,12 @@
 | 11/1/24  | Made changes to analytics component dashboard to see more than just likes, Began to work on adding TikTok analytics with Dan   | IC/OC | 50  |
 | 11/4/24  | Worked on poster sketch for project  | IC | 50 |
 
+# WEEK 10 LOG
+
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/6/24   | Began design and brainstorming of feed-page with Charlie  | IC | 50 |
+| 11/10/24  | Made changes to calendar component in dashboard and feed-page to see days posted as instagram and tiktok icons, worked on mock poster with Charlie, added schedule post routing button on feed-page, updated colors of icons on posting page, Worked on implementing more features of feed-page | OC | 360  |
+| 11/11/24  | | IC | 50 |
 
 
