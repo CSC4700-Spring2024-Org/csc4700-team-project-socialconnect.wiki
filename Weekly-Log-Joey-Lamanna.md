@@ -80,6 +80,14 @@
 | ------------- | ------------- |------------- | ------------- |
 | 11/6/24   | Began design and brainstorming of feed-page with Charlie  | IC | 50 |
 | 11/10/24  | Made changes to calendar component in dashboard and feed-page to see days posted as instagram and tiktok icons, worked on mock poster with Charlie, added schedule post routing button on feed-page, updated colors of icons on posting page, Worked on implementing more features of feed-page | OC | 360  |
-| 11/11/24  | | IC | 50 |
+| 11/11/24  | fixed Tiktok videos not loading in on feed-page with Dan, began implementing time picker with Dan and Charlie on feed-page for schedule posting feature| IC/OC | 180 |
+
+# WEEK 11 LOG
+
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/13/24   |   | IC | 50 |
+| 11/15/24  |  | OC | 360  |
+| 11/16/24-11/17/24   | | IC | 50 |
 
 
