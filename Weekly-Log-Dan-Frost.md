@@ -53,3 +53,9 @@ Week 9
 | ------------- | ------------- |------------- | ------------- |
 | 10/28/24 - 11/3/24 | Finished TikTok API call implementation | IC/OC  | 300m |
 | 11/1/24 | Implemented TikTok data into graph component | OC  | 60m |
+
+Week 9
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/4/24 - 11/10/24 | Started schedule future post development | IC/OC  | 300m |
+| 11/10/24 | Fixed poor error messages for login failures | OC  | 60m |
