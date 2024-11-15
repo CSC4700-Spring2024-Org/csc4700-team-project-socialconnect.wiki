@@ -291,4 +291,33 @@
 </tr>
 </table>
 </body>
+<body>
+<h1 style="font-size: 48px; font-weight: bold;">Week 10</h1>
+<table border="1">
+    <tr>
+        <th>Date</th>
+        <th>Task Description</th>
+        <th>IC/OC</th>
+        <th>Time Spent</th>
+    </tr>
+    <tr>
+        <td>10/28</td>
+        <td>Worked on analytics page</td>
+        <td>IC</td>
+        <td>2 hours</td>
+    </tr>
+<tr>
+        <td>10/30</td>
+        <td>Added TikTok to analytics</td>
+        <td>IC</td>
+        <td>2 hours</td>
+    </tr>
+<tr>
+        <td>11/1</td>
+        <td>Continued working with TikTok</td>
+        <td>IC</td>
+        <td>2 hours</td>
+</tr>
+</table>
+</body>
 </html>
