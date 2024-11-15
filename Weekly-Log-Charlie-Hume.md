@@ -301,22 +301,22 @@
         <th>Time Spent</th>
     </tr>
     <tr>
-        <td>10/28</td>
-        <td>Worked on analytics page</td>
+        <td>11/4</td>
+        <td>Created new post summary page that includes calendar</td>
         <td>IC</td>
-        <td>2 hours</td>
+        <td>3 hours</td>
     </tr>
 <tr>
-        <td>10/30</td>
-        <td>Added TikTok to analytics</td>
+        <td>11/6</td>
+        <td>Worked on designing post summary page</td>
         <td>IC</td>
-        <td>2 hours</td>
+        <td>4 hours</td>
     </tr>
 <tr>
-        <td>11/1</td>
-        <td>Continued working with TikTok</td>
+        <td>11/8</td>
+        <td>Continued improving post summary page</td>
         <td>IC</td>
-        <td>2 hours</td>
+        <td>3 hours</td>
 </tr>
 </table>
 </body>
