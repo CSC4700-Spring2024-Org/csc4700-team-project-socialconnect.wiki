@@ -10,3 +10,7 @@
 | 9/30 | Test/Troubleshoot Posting | OC | 60m |
 | 10/2 | Test/Troubleshoot Posting | OC | 60m |
 | 10/6 | Bug troubleshooting and release 2 prep | OC | 30m |
+| 9/23 | Homepage design discussion and working session | OC | 60m |
+| 11/11 | Implementing Analytics and Post-Feed Page | OC | 60m |
+| 11/13 | Implementing Analytics and Post-Feed Page| OC | 120m |
+| 11/17 | Finish Poster, Make Slides for release 3, Final feature touch ups and Bug troubleshooting | OC | 360m |
