@@ -86,8 +86,8 @@
 
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 11/13/24   |   | IC | 50 |
-| 11/15/24  |  | OC | 360  |
-| 11/16/24-11/17/24   | | IC | 50 |
+| 11/13/24 | Worked on submitting TikTok request for developer access with Dan | IC | 50 |
+| 11/15/24 | Finished Designing Schedule Posting Time-Picker | IC | 50m  |
+| 11/16/24-11/17/24 |Finished draft of poster design, slideshow for release 3, last minute features and bug fixes, alpha testing page | OC | 360m |
 
 
