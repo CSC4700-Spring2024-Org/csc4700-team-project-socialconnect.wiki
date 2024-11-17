@@ -7,5 +7,6 @@
 **suggestions**
 * Joey Lamanna - Joey offered advice for more personalization on Social Connect by adding their profile picture somewhere. Another suggestion Joey had was to fix an issue on the feed-page where clicking certain buttons on the calendar would cause the feed to refresh each time. Another piece of advice Joey offered was to keep the fonts consistent across the website because they are all different. 
 * Luke Franco - Luke had advice
+
 **How you will address their feedback for the Final Release**
 * We will take the steps necessary to take the advice to implement it in time for the final release based on our judgement of the importance of their advice.
