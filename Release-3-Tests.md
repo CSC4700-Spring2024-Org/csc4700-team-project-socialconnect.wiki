@@ -37,16 +37,16 @@ replies: null
 
 # Login
 
-Please verify account error returned when trying to login to unverified account? Pass (11/16)
-Invalid username/password error returned for all other unsuccessful logins? Pass (11/16)
+Please verify account error returned when trying to login to unverified account? Pass (11/16)  
+Invalid username/password error returned for all other unsuccessful logins? Pass (11/16)  
 
 # TikTok Integration
 
-Users can successfully login/logout on live site? Pass (11/16, 11/12, 11/01)
-Analytics show successfully and are accurate to information on TikTok app? Pass (11/17, 11/16, 11/15)
+Users can successfully login/logout on live site? Pass (11/16, 11/12, 11/01)  
+Analytics show successfully and are accurate to information on TikTok app? Pass (11/17, 11/16, 11/15)  
 
 # Instagram Integration
 
-Users can successfully login/logout on live site? Fail (Logout fails due to OAuth flow changes on 11/16. Login successful on 11/12)
-Analytics show successfully and are accurate to information on Instagram app? Pass (11/17, 11/16, 11/15)
-Can post successfully? Fail (failure on live site, passing locally on 11/14)
+Users can successfully login/logout on live site? Fail (Logout fails due to OAuth flow changes on 11/16. Login successful on 11/12)  
+Analytics show successfully and are accurate to information on Instagram app? Pass (11/17, 11/16, 11/15)  
+Can post successfully? Fail (failure on live site, passing locally on 11/14)  
