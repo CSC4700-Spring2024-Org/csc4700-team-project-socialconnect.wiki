@@ -384,4 +384,5 @@
 </tr>
 </table>
 </body>
+<h1 style="font-size: 48px; font-weight: bold;">Thanksgiving Break (11/27 - 12/1)</h1>
 </html>
