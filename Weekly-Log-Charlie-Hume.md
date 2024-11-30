@@ -331,20 +331,20 @@
     </tr>
     <tr>
         <td>11/11</td>
-        <td></td>
+        <td>Got user's profile picture implemented into connected platform buttons on both new pages</td>
         <td>IC</td>
         <td>3 hours</td>
     </tr>
 <tr>
         <td>11/13</td>
-        <td></td>
-        <td>IC</td>
-        <td>4 hours</td>
+        <td>Perfected platform buttons with profile picture</td>
+        <td>OC</td>
+        <td>3 hours</td>
     </tr>
 <tr>
         <td>11/15</td>
-        <td></td>
-        <td>IC</td>
+        <td>Created functionality for platform cards that are not connected</td>
+        <td>OC</td>
         <td>3 hours</td>
 </tr>
 </table>
