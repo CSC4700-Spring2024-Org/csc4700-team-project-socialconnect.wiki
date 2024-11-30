@@ -320,4 +320,33 @@
 </tr>
 </table>
 </body>
+<body>
+<h1 style="font-size: 48px; font-weight: bold;">Week 11</h1>
+<table border="1">
+    <tr>
+        <th>Date</th>
+        <th>Task Description</th>
+        <th>IC/OC</th>
+        <th>Time Spent</th>
+    </tr>
+    <tr>
+        <td>11/11</td>
+        <td></td>
+        <td>IC</td>
+        <td>3 hours</td>
+    </tr>
+<tr>
+        <td>11/13</td>
+        <td></td>
+        <td>IC</td>
+        <td>4 hours</td>
+    </tr>
+<tr>
+        <td>11/15</td>
+        <td></td>
+        <td>IC</td>
+        <td>3 hours</td>
+</tr>
+</table>
+</body>
 </html>
