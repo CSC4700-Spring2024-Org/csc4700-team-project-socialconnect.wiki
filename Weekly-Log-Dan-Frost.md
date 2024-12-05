@@ -54,8 +54,18 @@ Week 9
 | 10/28/24 - 11/3/24 | Finished TikTok API call implementation | IC/OC  | 300m |
 | 11/1/24 | Implemented TikTok data into graph component | OC  | 60m |
 
-Week 9
+Week 10
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/4/24 - 11/10/24 | Started schedule future post development | IC/OC  | 300m |
 | 11/10/24 | Fixed poor error messages for login failures | OC  | 60m |
+
+Week 11
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/11/24 - 11/17/24 | Continued schedule future post development | IC/OC  | 240m |
+
+Week 12
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/18/24 - 11/24/24 | YouTube integration | IC/OC  | 480m |
