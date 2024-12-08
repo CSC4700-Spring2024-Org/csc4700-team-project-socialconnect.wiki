@@ -95,9 +95,19 @@
 
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 11/20/24 | Worked on submitting TikTok request for developer access with Dan | IC | 50 |
-| 11/22/24 | Finished Designing Schedule Posting Time-Picker | IC | 50m  |
-| 11/23/24 - 11/25/24 |Finished draft of poster design, slideshow for release 3, last minute features and bug fixes, alpha testing page | OC | 360m |
+| 11/20/24 | Brainstorming for poster fixes and final release planning | IC | 50 |
+| 11/22/24 | Made multiple poster drafts to show to team and decide on best looking one | IC | 50m  |
+| 11/23/24 - 11/25/24 | Began working for on lightning talk slides | OC | 120m |
+
+# WEEK 13 LOG
+
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/26/24 - 12/1/24 | Very close to final draft of poster, abstract, and lightning talk slides| OC | 120m |
+| 12/1/24 | Went over final versions of poster and lightning talk slides, rehearsed what to say for lightning talk, and final css fixes and Youtube API displaying on calendar| IC / OC| 180m |
+| 12/3/24 - 12/4/24 | Rehearsed lightning talk and final bug fixes and implementation | IC/OC | 360m |
+| 12/6/24| Final Presentation! | IC/OC | 120m |
+
 
 
 
