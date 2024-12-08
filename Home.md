@@ -45,11 +45,15 @@ One of the biggest scope adjustments we made this semester was focusing on the f
 
 # 4. Risks
 Link to the risks you enumerated on your wiki.
+
 # 5. Design
 ## 5.1 Design Narrative
 New content – Provide a one-paragraph narrative to accompany your updated design diagram.
+
 ## 5.2 Design Diagram(s)
 Link to your updated design diagram here.
+<img width="534" alt="Screenshot 2024-12-08 at 3 10 10 PM" src="https://github.com/user-attachments/assets/dbb0e736-59d2-42e6-a1b5-c8678c68bd19">
+
 # 6. Implementation
 ## 6.1 Development Environment
 Link to the tech stack wiki entry for your project and the development tools you used. If you have
