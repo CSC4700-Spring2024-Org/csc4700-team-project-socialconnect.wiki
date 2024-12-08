@@ -51,8 +51,7 @@ Link to the risks you enumerated on your wiki.
 New content – Provide a one-paragraph narrative to accompany your updated design diagram.
 
 ## 5.2 Design Diagram(s)
-Link to your updated design diagram here.
-<img width="534" alt="Screenshot 2024-12-08 at 3 10 10 PM" src="https://github.com/user-attachments/assets/dbb0e736-59d2-42e6-a1b5-c8678c68bd19">
+[Social Connect](https://github.com/CSC4700-Spring2024-Org/csc4700-team-project-socialconnect/wiki/Updated-Design-Diagram)
 
 # 6. Implementation
 ## 6.1 Development Environment
