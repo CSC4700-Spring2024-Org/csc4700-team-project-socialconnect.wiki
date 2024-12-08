@@ -33,8 +33,8 @@ Social Connect is a social media dashboard that allows users to see all their co
 
  ## 2.2 Requirements Analysis Artifact
 
-[Release 1 Tests Social Connect] (https://github.com/CSC4700-Spring2024-Org/csc4700-team-project-socialconnect/wiki/Release-1-Tests)
-[Release 1 Retrospective Social Connect] (https://github.com/CSC4700-Spring2024-Org/csc4700-team-project-socialconnect/wiki/Release-1-Retrospective)
+[Release 1 Tests Social Connect](https://github.com/CSC4700-Spring2024-Org/csc4700-team-project-socialconnect/wiki/Release-1-Tests)
+[Release 1 Retrospective Social Connect](https://github.com/CSC4700-Spring2024-Org/csc4700-team-project-socialconnect/wiki/Release-1-Retrospective)
 
 New projects for this semester, link to the artifact that you submitted for Release 1 - this would be
 one of the following: interviews with stakeholders, observation of stakeholders, wireframe (or
