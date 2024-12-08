@@ -99,5 +99,5 @@ advice do you have for your fellow students to succeed with their senior project
 Note: Direct quotes will be shared anonymously with future senior projects classes.
 
 # 10. Cybersecurity
-New content – Cybersecurity minors should append a Cybersecurity section to this report to fulfill
-the requirements for their minor
+
+A big focus when developing our web application was ensuring the security of our users. Our login system hashes and salts a user's password in our SQL database. They are also required to verify their account before being able to access our platform. Our applications utilizes OAuth logins for TikTok, Youtube, and Instagram. We also implemented a JWT based access and refresh token login system.
