@@ -22,7 +22,9 @@ Social Connect is a social media dashboard that allows users to see all their co
 ## 2.1 Key User Stories
 | User Story | Status | 
 | ------------- | ------------- |
-| As a creator, I would want to have my accounts remain linked after logging out, so that I don't have to waste time signing into my socials every time I log on | Met *shallow trench|
+| As a creator, I would want to have my accounts remain linked after logging out, so that I don't have to waste time signing into my socials every time I log on | Met |
+| As a creator, I want to see trends in analytics (Likes, shares, new followers, views, watch time) for multiple platforms, so that I can adjust my content accordingly. Stakeholder suggested doing recent 5-10 posts rather than last 7 days. (Charlie)  | Met *shallow trench|
+| | | |
 
 Create a table with two columns – User story, Status. Create a row for each user story, by either
 linking to key user stories on your kanban board, or copying the text. Then indicate status:
