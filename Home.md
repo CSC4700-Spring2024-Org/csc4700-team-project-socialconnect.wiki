@@ -73,18 +73,18 @@ Link to two or more screenshots for the user interface of your application.
 # 7. Testing
 
 ## 7.1 Test Scenarios
-Link to the table of test scenarios from Release 3, and update with the current status (pass/fail).
+
+[Release 3 Test Scenaraios](https://github.com/CSC4700-Spring2024-Org/csc4700-team-project-socialconnect/wiki/Release-3-Tests)
 
 ## 7.2 Alpha Test Results
-Link to the alpha test report from your Release 3 artifacts.
+[Release 3 alpha tests](https://github.com/CSC4700-Spring2024-Org/csc4700-team-project-socialconnect/wiki/Alpha-Test-Results)
 
 ## 7.3 Known Issues
 List any known issues (bugs) for the application by linking to the issue numbers.
 
 # 8. Future Plans for the Project
-New content – Briefly indicate where you’d like to go next with the project. Will you continue it as a
-hobby project or possibly an independent study? Do you plan to release it to market? Would you
-permit future Senior Projects students to continue your project?
+
+We would like to continue working on the project to go from sandbox mode to a developer version where we can have more than just Joey as a user linking accounts. From there we would like to get as many people using Social Connect, and hopefully can have ads to make some revenue on the site when it is fully polished and deployed to the public. We do not permit future Senior Projects students to continue working on our project.
 
 # 9. Project Retrospective
 New content – Briefly summarize your team’s answers to the retrospective questions covered
