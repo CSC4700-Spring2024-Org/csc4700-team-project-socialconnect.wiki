@@ -37,7 +37,7 @@ Social Connect is a social media dashboard that allows users to see all their co
 
 [Release 1 Retrospective Social Connect](https://github.com/CSC4700-Spring2024-Org/csc4700-team-project-socialconnect/wiki/Release-1-Retrospective)
 
-[Release 1 Documentation Social Connect]()
+[Release 1 Documentation Social Connect](https://github.com/CSC4700-Spring2024-Org/csc4700-team-project-socialconnect/wiki/Release-1-Documentation)
 
 
 New projects for this semester, link to the artifact that you submitted for Release 1 - this would be
