@@ -22,7 +22,7 @@ Social Connect is a social media dashboard that allows users to see all their co
 ## 2.1 Key User Stories
 | User Story | Status | 
 | ------------- | ------------- |
-| 12/9/24 - 12/11/24 | Wrap up of class, Final report, 5 min demo, retrospective | IC/OC | 120m |
+| 12/9/24 - 12/11/24 | Wrap up of class, Final report, 5 min demo, retrospective |
 Create a table with two columns – User story, Status. Create a row for each user story, by either
 linking to key user stories on your kanban board, or copying the text. Then indicate status:
 Completed, Deferred, Removed. Also indicate if the story is part of the shallow trench.
