@@ -99,7 +99,7 @@ CSC 2053 was one of the most useful courses we took for this project because of 
 advice do you have for your fellow students to succeed with their senior projects?
 Note: Direct quotes will be shared anonymously with future senior projects classes.
 
-
+One of the biggest pieces of advice we can offer is to use your resources. You have many professors and peers around you who are so open to helping and wanting to see you succeed. Another piece of advice is commit early and often. Don't be afraid to experiment with new technologies and don't be afraid to tackle a big project because it is your senior project after all.
 
 # 10. Cybersecurity
 
