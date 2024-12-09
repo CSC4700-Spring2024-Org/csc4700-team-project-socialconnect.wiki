@@ -69,3 +69,9 @@ Week 12
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/18/24 - 11/24/24 | YouTube integration | IC/OC  | 480m |
+
+
+Week 13
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/25/24 - 12/1/24 | YouTube integration | OC  | 360m |
