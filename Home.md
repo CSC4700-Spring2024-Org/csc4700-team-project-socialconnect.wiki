@@ -95,9 +95,7 @@ We did a good job accomplishing what we set out to do which was creating a socia
 
 CSC 2053 was one of the most useful courses we took for this project because of our exposure to React and working with CSS styling was crucial to the success of this project. CSC 4480 was very helpful for working with the mySQL database for our project. Computer Systems II was another helpful course to help implement multithreading to help load the API calls faster. Lastly, a integral course to the success of this project was CSC 4700 because that really helped us learn the Agile process and optimizing our development. One additional topic we recommend is an introductory guide to cloud hosting, so that if people want to host their application they know where to start.  
 
-## 9.3 Advice: In Fall 2025, a new cohort of seniors will begin work on their Senior Projects. What
-advice do you have for your fellow students to succeed with their senior projects?
-Note: Direct quotes will be shared anonymously with future senior projects classes.
+## 9.3 Advice: In Fall 2025, a new cohort of seniors will begin work on their Senior Projects. What advice do you have for your fellow ## students to succeed with their senior projects?
 
 One of the biggest pieces of advice we can offer is to use your resources. You have many professors and peers around you who are so open to helping and wanting to see you succeed. Another piece of advice is commit early and often. Don't be afraid to experiment with new technologies and don't be afraid to tackle a big project because it is your senior project after all.
 
