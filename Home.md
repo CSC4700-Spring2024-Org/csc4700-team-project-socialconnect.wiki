@@ -56,8 +56,7 @@ The main thing that changed in our design is where we were making our API calls 
 
 # 6. Implementation
 ## 6.1 Development Environment
-Link to the tech stack wiki entry for your project and the development tools you used. If you have
-more than one repo, be sure to identify the purpose and URL of each one
+[Social Connect Tech Stack](https://github.com/CSC4700-Spring2024-Org/csc4700-team-project-socialconnect/wiki/Tech-Stack)
 ## 6.2 Implementation Challenges
 New content – Briefly explain any obstacles you encountered during implementation and how you
 resolved them. Several teams already documented these to some degree; if so, link to the wiki
