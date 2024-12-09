@@ -395,22 +395,28 @@
         <th>Time Spent</th>
     </tr>
     <tr>
-        <td>11/18</td>
-        <td>Presented release 3</td>
+        <td>12/2</td>
+        <td>Started new profile page</td>
         <td>IC</td>
-        <td>15 mins</td>
+        <td>3 hours</td>
     </tr>
 <tr>
-        <td>11/20</td>
-        <td>Release 3 Presentations</td>
+        <td>12/4</td>
+        <td>Worked on new profile page</td>
         <td>OC</td>
-        <td>1 hour</td>
+        <td>3 hours</td>
     </tr>
 <tr>
-        <td>11/22</td>
-        <td>Release 3 Presentations</td>
+        <td>12/5</td>
+        <td>Finished profile page. Resolved merge conflicts.</td>
         <td>OC</td>
-        <td>1 hour</td>
+        <td>4 hours</td>
+</tr>
+<tr>
+        <td>12/6</td>
+        <td>Practiced Lightning Talk, finalized project</td>
+        <td>OC</td>
+        <td>2 hours</td>
 </tr>
 </table>
 </body>
