@@ -86,20 +86,20 @@ List any known issues (bugs) for the application by linking to the issue numbers
 We would like to continue working on the project to go from sandbox mode to a developer version where we can have more than just Joey as a user linking accounts. From there we would like to get as many people using Social Connect, and hopefully can have ads to make some revenue on the site when it is fully polished and deployed to the public. We do not permit future Senior Projects students to continue working on our project.
 
 # 9. Project Retrospective
-New content – Briefly summarize your team’s answers to the retrospective questions covered
-during the last class.
 
 ## 9.1 Reflection: Looking back across all sprints this semester, what went well with your project?
-What could be improved for a future project? What “lessons learned” will you carry forward
-with you from this experience?
 
-## 9.2 Curriculum: Which topics and courses were most useful for your senior project? Are there any
-additional topics that you’d like to see included in CSC 4700 or other courses that would
-support Senior Projects well?
+We did a good job accomplishing what we set out to do which was creating a social media aggregator. It works fairly well for our use case of posting shorts and was decently reliable but in a future project we might want to expand this to work for more types of media and other use cases besides just short form content. We learned a lot about architecture design and how to set up systems that we could generalize easily which helped us implement other API's extremely fast. 
+
+## 9.2 Curriculum: Which topics and courses were most useful for your senior project? 
+
+CSC 2053 was one of the most useful courses we took for this project because of our exposure to React and working with CSS styling was crucial to the success of this project. CSC 4480 was very helpful for working with the mySQL database for our project. Computer Systems II was another helpful course to help implement multithreading to help load the API calls faster. Lastly, a integral course to the success of this project was CSC 4700 because that really helped us learn the Agile process and optimizing our development. One additional topic we recommend is an introductory guide to cloud hosting, so that if people want to host their application they know where to start.  
 
 ## 9.3 Advice: In Fall 2025, a new cohort of seniors will begin work on their Senior Projects. What
 advice do you have for your fellow students to succeed with their senior projects?
 Note: Direct quotes will be shared anonymously with future senior projects classes.
+
+
 
 # 10. Cybersecurity
 
