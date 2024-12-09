@@ -385,4 +385,33 @@
 </table>
 </body>
 <h1 style="font-size: 48px; font-weight: bold;">Thanksgiving Break (11/27 - 12/1)</h1>
+<body>
+<h1 style="font-size: 48px; font-weight: bold;">Week 13</h1>
+<table border="1">
+    <tr>
+        <th>Date</th>
+        <th>Task Description</th>
+        <th>IC/OC</th>
+        <th>Time Spent</th>
+    </tr>
+    <tr>
+        <td>11/18</td>
+        <td>Presented release 3</td>
+        <td>IC</td>
+        <td>15 mins</td>
+    </tr>
+<tr>
+        <td>11/20</td>
+        <td>Release 3 Presentations</td>
+        <td>OC</td>
+        <td>1 hour</td>
+    </tr>
+<tr>
+        <td>11/22</td>
+        <td>Release 3 Presentations</td>
+        <td>OC</td>
+        <td>1 hour</td>
+</tr>
+</table>
+</body>
 </html>
