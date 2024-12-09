@@ -109,7 +109,7 @@
 | 12/6/24| Final Presentation! | IC/OC | 120m |
 
 
-# WEEK 13 LOG
+# WEEK 14 LOG
 
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
