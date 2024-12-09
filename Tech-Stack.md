@@ -9,3 +9,7 @@ We utilized Spring Boot for our backend because it provides robust packages for 
 ## Database - MySQL  
 
 We used a MySQL database because we were all familiar with the syntax for the queries and needed a relational database given the structure of the data we would be storing. Our database was hosted on AWS using RDS.  
+
+## Development Tools
+
+We utilized VS Code for our development.  
