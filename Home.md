@@ -49,7 +49,7 @@ Link to the risks you enumerated on your wiki.
 # 5. Design
 ## 5.1 Design Narrative
 
-New content – Provide a one-paragraph narrative to accompany your updated design diagram.
+The main thing that changed in our design is where we were making our API calls from. We changed from making our API calls from our frontend to our backend to increase security and performance. By making our API calls from the backend, our user's social media API tokens never have to touch our frontend which could be intercepted or taken through certain vulnerabilities. It also allows us to multi-thread our calls, increasing performance when we are making so many calls to different platforms.
 
 ## 5.2 Design Diagram(s)
 [Social Connect Updated Design Diagram](https://github.com/CSC4700-Spring2024-Org/csc4700-team-project-socialconnect/wiki/Updated-Design-Diagram)
