@@ -109,7 +109,7 @@ Second obstacle -
 ```
 
 ## 6.4 User Interface
-Link to two or more screenshots for the user interface of your application.
+[UI Screenshots](https://github.com/CSC4700-Spring2024-Org/csc4700-team-project-socialconnect/wiki/Social-Connect-UI-Screenshots)
 # 7. Testing
 
 ## 7.1 Test Scenarios
