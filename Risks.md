@@ -1,0 +1,1 @@
+The biggest risk with our application is for being denied approval for production by the social media platforms or their API changing. If their API changes or the requirements to use it change we have to restructure our API call logic slightly.
