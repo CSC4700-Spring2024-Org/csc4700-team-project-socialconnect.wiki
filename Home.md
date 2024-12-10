@@ -26,7 +26,7 @@ Social Connect is a social media dashboard that allows users to see all their co
 | As a creator, I want to see trends in analytics (Likes, shares, new followers, views, watch time) for multiple platforms, so that I can adjust my content accordingly. Stakeholder suggested doing recent 5-10 posts rather than last 7 days. (Charlie)  | Met *shallow trench|
 |As a creator, I want my logins to other sites to be stored securely | Met |
 |As a creator, I want analytics and comments to load within 5 seconds| Met |
-| As a creator, I would want the analytics to refresh every 5 minutes, so that the data is always up to date| Deferred |
+| As a creator, I would want the analytics to refresh every 5 minutes, so that the data is always up to date| Met |
 | As a creator, I want to customize the look of my dashboard, so that I can match it to the theme of my brand. Specifically the color scheme according to our interview with a stakeholder| Deferred|
 |As a creator, I want to have a moderator role, so that I can have trusted team members delete bad comments or post for me without having full permission to my accounts. (From Stakeholder) | Removed |
 |As a creator, I want to be able to search comments across platforms for keywords so that I can reply to certain comments easily. Stakeholder wants to filter out negative comments| Deferred |
