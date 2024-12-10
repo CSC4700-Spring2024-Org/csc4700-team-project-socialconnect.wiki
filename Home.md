@@ -120,7 +120,11 @@ Link to two or more screenshots for the user interface of your application.
 [Release 3 alpha tests](https://github.com/CSC4700-Spring2024-Org/csc4700-team-project-socialconnect/wiki/Alpha-Test-Results)
 
 ## 7.3 Known Issues
-List any known issues (bugs) for the application by linking to the issue numbers.
+* YouTube posting doesn't refresh token automatically, if token expired YouTube posting will fail
+* Can only post to YouTube successfully when also posting to Instagram due to differences in process flow for posting to Instagram vs YouTube - processed file isn't referenced correctly
+* Replying to YouTube comments isn't functional
+* Frontend redirect logic for YouTube and TikTok logic is broken - logs in users successfully in backend but causes users to show up as logged out from all platforms when they sign in until they refresh page
+* Carousel and photo posting for Instagram don't work
 
 # 8. Future Plans for the Project
 
@@ -138,7 +142,7 @@ CSC 2053 was one of the most useful courses we took for this project because of 
 
 ## 9.3 Advice: In Fall 2025, a new cohort of seniors will begin work on their Senior Projects. What advice do you have for your fellow students to succeed with their senior projects?
 
-One of the biggest pieces of advice we can offer is to use your resources. You have many professors and peers around you who are so open to helping and wanting to see you succeed. Another piece of advice is commit early and often. Don't be afraid to experiment with new technologies and don't be afraid to tackle a big project because it is your senior project after all.
+One of the biggest pieces of advice we can offer is to use your resources. You have many professors and peers around you who are so open to helping and wanting to see you succeed. Another piece of advice is commit early and often. Don't be afraid to experiment with new technologies. Don't be afraid to tackle a big project - it's your senior project after all.
 
 # 10. Cybersecurity
 
