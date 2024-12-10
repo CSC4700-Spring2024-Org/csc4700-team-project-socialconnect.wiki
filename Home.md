@@ -58,14 +58,34 @@ The main thing that changed in our design is where we were making our API calls 
 ## 6.1 Development Environment
 [Social Connect Tech Stack](https://github.com/CSC4700-Spring2024-Org/csc4700-team-project-socialconnect/wiki/Tech-Stack)
 ## 6.2 Implementation Challenges
-New content – Briefly explain any obstacles you encountered during implementation and how you
-resolved them. Several teams already documented these to some degree; if so, link to the wiki
-entry or issue.
+One obstacle we encountered during implementation was dealing with the different formats for each platform. Although we were (mostly) able to get the same information from each platform, the metrics and fields were organized differently. Another problem we ran into was implementing OAuth for TikTok and YouTube. We had issues getting RestTemplate to properly encode our fields and we also had issues getting the result from our callback uri to our frontend so that the user was shown as logged in.
+
 ## 6.3 Code Samples
-Link to two or more small code snippets for key aspects of your project. Ones that show how you
-resolved the challenges in 6.2 are particularly relevant. These may be sections of a file or a
-particular commit. You may also just copy in the code section (be sure to format it using the “triple
-backtick”).
+First obstacle -  
+```const combinedPosts = [
+    ...(tiktokPage ? tiktokPage.videos.data.videos.map(post => ({
+      timestamp: post.create_time * 1000,
+      source: 'TikTok',
+      caption: post.video_description,
+      media_url: post.id,
+      media_type: 'VIDEO'
+    })) : []),
+    ...instaPage.business_discovery.media.data.map(post => ({
+      ...post,
+      timestamp: post.timestamp,
+      source: 'Instagram'
+    })),
+    ...(youtubePage ? youtubePage.videos.map(post => ({
+      timestamp: post.contentDetails.videoPublishedAt,
+      source: 'YouTube',
+      caption: null,
+      media_url: post.contentDetails.videoId,
+      media_type: 'VIDEO'
+    })) : [])
+  ]
+  
+  combinedPosts.sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
+```
 
 ## 6.4 User Interface
 Link to two or more screenshots for the user interface of your application.
