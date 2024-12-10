@@ -44,7 +44,7 @@ Social Connect is a social media dashboard that allows users to see all their co
 One of the biggest scope adjustments we made this semester was focusing on the functionality as well as enhancing the user UI. This meant we would not have time to add things such as a customizable experience for the user dashboard. This also meant other features like searching and filtering comments was delayed to ensure we achieved the shallow trench and that our site looked more professional. Doing this we were able to achieve implementing 3 different social media APIs: TikTok, Instagram, and YouTube. This allowed us to focus on getting the most amount of analytics and and posting functionality in one place which was the overall goal when we came up with the idea for Social Connect. One pivot we made was not fully implementing TikTok posting functionality because we needed developer functionality while we only had the sandbox version. We made this decision because of TikTok's requirements for developer access and it was not within our scope of this semester. 
 
 # 4. Risks
-Link to the risks you enumerated on your wiki.
+[Risks](https://github.com/CSC4700-Spring2024-Org/csc4700-team-project-socialconnect/wiki/Risks)
 
 # 5. Design
 ## 5.1 Design Narrative
