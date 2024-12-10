@@ -86,6 +86,27 @@ First obstacle -
   
   combinedPosts.sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
 ```
+Second obstacle -  
+```
+            String decodedCode = URLDecoder.decode(code, StandardCharsets.UTF_8.name());
+            URIBuilder builder = new URIBuilder(tiktokTokenURL); 
+            HttpPost post = new HttpPost(builder.build());
+
+            List<NameValuePair> urlParameters = new ArrayList<>();
+            urlParameters.add(new BasicNameValuePair("code", decodedCode));
+            urlParameters.add(new BasicNameValuePair("grant_type", "authorization_code"));
+            urlParameters.add(new BasicNameValuePair("client_key", tiktokClientKey));
+            urlParameters.add(new BasicNameValuePair("client_secret", tiktokClientSecret));
+            urlParameters.add(new BasicNameValuePair("redirect_uri", tiktokRedirectURI));
+
+            post.setEntity(new UrlEncodedFormEntity(urlParameters));
+            post.setHeader("Content-Type", "application/x-www-form-urlencoded");
+            CloseableHttpClient httpclient = HttpClients.createDefault();
+            CloseableHttpResponse httpResponse = httpclient.execute(post);
+
+            HttpEntity entity = httpResponse.getEntity();
+            String responseString = EntityUtils.toString(entity, StandardCharsets.UTF_8);
+```
 
 ## 6.4 User Interface
 Link to two or more screenshots for the user interface of your application.
